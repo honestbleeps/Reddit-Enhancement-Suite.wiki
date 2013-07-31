@@ -21,11 +21,16 @@
 * Custom categories for macros with separate dropdown menus
 * Notifications sometimes include links into settings
 * Never-Ending Reddit more user-friendly when paused
+* User info popup's "give gold" link opens "gild comment" box on comment page
+* Superscript comment editor tool improved (#406)
+* Re-order rows in settings console tables with drag-and-drop
 
 #Bugfixes
+* Settings console subreddit autocomplete dropdown visible again
 * "My subreddits" dropdown loads quicker (and caches properly)
 * account switcher works for passwords containing `+`
 * "limit search to subreddit" works in multi-reddits 
+* hiding posts works in multi-subreddits
 * image gallery expandos don't show the wrong caption if the image lacks a caption
 * tumblr expando in comments toggles properly instead of opening several times
 * flickr expando improvements
@@ -33,4 +38,7 @@
 * Excessive saves to localStorage less excessive (how often, not how much)
 * Night mode CSS tidied up, added multireddit support
 * "hide child comments" works when "gift gold" is open
-* 
+* Keyboard navigation's 'go to link' only observes real links
+* Username hider doesn't break mod pages
+* Private mode respected in Firefox
+* Upvote/downvote count fixed on /r/subreddit/comments page
