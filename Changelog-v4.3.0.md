@@ -2,6 +2,14 @@
 
 #Features
 
+
+
 #Enhancements
 
+* Keyboard console support for navigating to multi-reddits (#483)
+* Keyboard console support for toggling nsfw filter (#480)
+
+
 #Bugfixes
+* multi
+* tumblr expando in comments 
