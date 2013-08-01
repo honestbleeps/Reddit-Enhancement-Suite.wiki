@@ -2,15 +2,16 @@
 
 # New Features
 * support for 3 new image hosts: mediacru.sh, memegen, makeameme
+* support for vine videos
 * Moderators can add custom "filter by title" tabs to subreddit
 * Moderators can specify whether or not their subreddit is "night mode compatible" (RES will disable the stylesheet in subreddits that don't do this)
-
-#Enhancements
-* "Show parent comment" shows the whole thread (as much as is visible)
-* Post filter notification
 * Keyboard console support for navigating to multi-reddits (#483)
 * Keyboard console support for toggling nsfw filter (#480)
 * Keyboard console command to go to user profile
+
+# Smaller Enhancements
+* "Show parent comment" shows the whole thread (as much as is visible)
+* Post filter notification
 * Option to disable image captions on expando
 * Pink user tag color
 * Comment tools, big editor, live preview broken into separate modules
@@ -23,6 +24,7 @@
 * Superscript comment editor tool improved (#406)
 * Re-order rows in settings console tables with drag-and-drop
 * "My subreddits" dropdown loads quicker (and caches properly)
+* clicking outside of the "My Subreddits" dropdown now closes it
 
 #Bugfixes
 * Settings console subreddit autocomplete dropdown visible again
@@ -41,3 +43,6 @@
 * Private mode respected in Firefox
 * Upvote/downvote count fixed on /r/subreddit/comments page
 * fixed broken memegen support
+* fix for broken selftext toggles
+* fix for wrong-sized tumblr and other buttons on certain pages
+* all sorts of other small bugs/quirks
