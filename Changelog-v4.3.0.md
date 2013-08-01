@@ -8,6 +8,7 @@
 * Keyboard console support for navigating to multi-reddits (#483)
 * Keyboard console support for toggling nsfw filter (#480)
 * Keyboard console command to go to user profile
+* Opera 15+ support (with caveats: there are known issues with Account Switcher, adding image links to history, etc - Opera hasn't entirely replicated Chrome here so some things will need work)
 
 # Smaller Enhancements
 * "Show parent comment" shows the whole thread (as much as is visible)
