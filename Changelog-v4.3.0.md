@@ -3,6 +3,7 @@
 # New Features
 * support for 3 new image hosts: mediacru.sh, memegen, makeameme
 * support for vine videos
+* "Show parent comment" shows the whole thread (as much as is visible)
 * Moderators can add custom "filter by title" tabs to subreddit
 * Moderators can specify whether or not their subreddit is "night mode compatible" (RES will disable the stylesheet in subreddits that don't do this)
 * Keyboard console support for navigating to multi-reddits (#483)
@@ -11,7 +12,6 @@
 * Opera 15+ support (with caveats: there are known issues with Account Switcher, adding image links to history, etc - Opera hasn't entirely replicated Chrome here so some things will need work)
 
 # Smaller Enhancements
-* "Show parent comment" shows the whole thread (as much as is visible)
 * Post filter notification
 * Option to disable image captions on expando
 * Pink user tag color
