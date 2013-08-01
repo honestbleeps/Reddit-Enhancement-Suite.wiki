@@ -1,11 +1,9 @@
 [closed issues](https://github.com/honestbleeps/Reddit-Enhancement-Suite/issues?direction=desc&page=1&sort=updated&state=closed)
 
-# Big New Features
-* mediacru.sh support
-* memegen support
+# New Features
+* support for 3 new image hosts: mediacru.sh, memegen, makeameme
 * Moderators can add custom "filter by title" tabs to subreddit
-
-
+* Moderators can specify whether or not their subreddit is "night mode compatible" (RES will disable the stylesheet in subreddits that don't do this)
 
 #Enhancements
 * "Show parent comment" shows the whole thread (as much as is visible)
@@ -24,10 +22,10 @@
 * User info popup's "give gold" link opens "gild comment" box on comment page
 * Superscript comment editor tool improved (#406)
 * Re-order rows in settings console tables with drag-and-drop
+* "My subreddits" dropdown loads quicker (and caches properly)
 
 #Bugfixes
 * Settings console subreddit autocomplete dropdown visible again
-* "My subreddits" dropdown loads quicker (and caches properly)
 * account switcher works for passwords containing `+`
 * "limit search to subreddit" works in multi-reddits 
 * hiding posts works in multi-subreddits
@@ -42,3 +40,4 @@
 * Username hider doesn't break mod pages
 * Private mode respected in Firefox
 * Upvote/downvote count fixed on /r/subreddit/comments page
+* fixed broken memegen support
