@@ -36,6 +36,10 @@ Create `lib/modules/hosts/yourwebsite.js` and put something like this inside:
 
 You are encouraged to read through the code for other hosts in `lib/modules/hosts/` for reference.
 
+### Adding your file to the browser manifests
+
+Make sure the browser knows to load your file: add it to manifest.json in Chrome and OperaBlink, the Firefox loader, and the Opera loader.
+
 ## Adding yourself to the settings
 
 Edit `lib/modules/uploads.js` to add yourself to the settings window so that users can choose you as a provider. You'll find something like this near the top:
