@@ -1,4 +1,4 @@
-So you want to add a new media hosting service to RES? Great, here's what you do. First, make sure you meet the requirements:
+So you want to add a new media hosting upload service to RES? Great, here's what you do. First, make sure you meet the requirements:
 
 1. You have a public API that is rate-limited per-user, rather than per-application (or you can provide an unlimited API key)
 2. Files hosted on your website have RES expando support (or native Reddit expando support)
@@ -12,6 +12,7 @@ Create `lib/modules/hosts/yourwebsite.js` and put something like this inside:
 
     modules['uploader'].hosts['/* the canonical name of your host module */'] = {
         name: 'MediaCrush',
+        description: '/* A blurb to show in RES references for preferredHost. You can use HTML */'
         blurb: '/* A blurb to show on the submit page. You can use HTML. */',
         maxSize: /* maximum size of an upload on your service, in bytes */,
         load: function(ui) {
@@ -39,40 +40,6 @@ You are encouraged to read through the code for other hosts in `lib/modules/host
 ### Adding your file to the browser manifests
 
 Make sure the browser knows to load your file: add it to manifest.json in Chrome and OperaBlink, the Firefox loader, and the Opera loader.
-
-## Adding yourself to the settings
-
-Edit `lib/modules/uploads.js` to add yourself to the settings window so that users can choose you as a provider. You'll find something like this near the top:
-
-    options: {
-        preferredHost: {
-            values: [
-                {
-                    name: '<img width="16" height="16" src="' + MediaCrush.logo + '" style="position: relative; top: 3px" /> \
-                        <a href="https://mediacru.sh/about" target="_blank">MediaCrush</a>',
-                    value: 'mediacrush'
-                }
-            ],
-        }
-    },
-
-Add your host to the `values` array so it looks something like this:
-
-    options: {
-        preferredHost: {
-            values: [
-                {
-                    name: '<img width="16" height="16" src="' + MediaCrush.logo + '" style="position: relative; top: 3px" /> \
-                        <a href="https://mediacru.sh/about" target="_blank">MediaCrush</a>',
-                    value: 'mediacrush'
-                },
-                {
-                    name: 'HTML for the radio button on the settings window that selects your host',
-                    value: 'the canonical name of your host module'
-                }
-            ],
-        }
-    },
 
 ## Submit your pull request
 
