@@ -8,38 +8,9 @@ Sounds good? Great, here's what you do. First, make sure you have a GitHub accou
 
 ## Adding your host file
 
-Create `lib/modules/hosts/yourwebsite.js` and put something like this inside:
-
-    modules['uploader'].hosts['/* the canonical name of your host module */'] = {
-        name: 'MediaCrush',
-        description: '/* A blurb to show in RES references for preferredHost. You can use HTML */'
-        blurb: '/* A blurb to show on the submit page. You can use HTML. */',
-        maxSize: /* maximum size of an upload on your service, in bytes */,
-        load: function(ui) {
-            /* This is called when the submit page loads */
-        },
-        handleFile: function(file, ui, progressBar) {
-            var blurb = ui.querySelector('.blurb'); // This will grab the blurb element
-            blurb.innerHTML = 'Uploading...';
-            var url = document.getElementById('url'); // This is the submit form's URL field
-
-            /* 
-             * Add code to upload the file here.
-             * `file` is a JavaScript File object.
-             * `ui` is the div that contains all of the file submission UI.
-             * `progressBar` is a div whose width you can set with the current progress.
-             */
-
-            progressBar.classList.add('progress-red'); // For when there was an error
-            progressBar.classList.add('progress-green'); // For when you're thinking about life
-        }
-    };
+Copy the [example](https://github.com/honestbleeps/Reddit-Enhancement-Suite/blob/master/examples/host.js) host to `lib/modules/hosts/yourwebsite.js`.
 
 You are encouraged to read through the code for other hosts in `lib/modules/hosts/` for reference.
-
-### Adding your file to the browser manifests
-
-Make sure the browser knows to load your file: add it to manifest.json in Chrome and OperaBlink, the Firefox loader, and the Opera loader.
 
 ## Submit your pull request
 
